@@ -1,0 +1,951 @@
+[
+  {
+    "original_supplied_name": "ACER LIMITED",
+    "outcome": "matched",
+    "retrieval_status": "ok",
+    "matched_company_name": "ACER U.K. LIMITED",
+    "company_number": "02252821",
+    "company_status": "active",
+    "incorporation_date": "1988-05-09",
+    "registered_office_address": "Ground Floor, West Wing, Heathrow Boulevard 4, 280 Bath Road, West Drayton, Middlesex, UB7 0DQ, England",
+    "sic_codes": "46510 - Wholesale of computers, computer peripheral equipment and software",
+    "previous_company_names": "ACER INTERNATIONAL LIMITED",
+    "match_confidence": "medium",
+    "match_score": "84",
+    "matched_on": "current name (jurisdiction variant)",
+    "blocking_reason": "",
+    "notes": "AUTOMATED ASSESSMENT (before manual review): The name matches exactly, but the only filed activity for 02322276 is property or finance. Where the supplied name is a trading brand this usually indicates an unrelated company that happens to share the name. An exact name match was found, but 'ACER U.K. LIMITED' (02252821) is the same name with a UK jurisdiction marker. For a well-known brand the jurisdiction variant is often the intended entity and the exact match an unrelated company. The supplied name is a single short token, so name evidence is weaker than the score suggests: many unrelated companies share short names, and an organisation may use one only as a trading brand. The automated stage withheld identity because its evidence did not support asserting the original candidate. The candidate and its score are reported so that a reviewer can confirm or reject it. REVIEW DECISION: resolved to ACER U.K. LIMITED (02252821) rather than the exact-name match ACER LIMITED (02322276). Evidence: 02322276 files under SIC 68100/68209, buying and selling of own real estate, and was previously named RINGBUSY LIMITED; 02252821 files under SIC 46510, wholesale of computers and peripherals, and was previously named ACER INTERNATIONAL LIMITED. The filed activity and name history both indicate 02252821 is the UK arm of the technology group and 02322276 an unrelated company sharing the name. Basis: Companies House filed data, both records retrieved in this run. Residual uncertainty: if the supplied list did mean a property company, this is wrong; nothing in the register settles the intent. OPERATING LOCATION: not established. The registered office at 280 Bath Road, West Drayton reads as a genuine commercial address rather than an agent's, but a check of Acer's published UK material did not confirm it as an operating site. The field is left empty deliberately: this record was looked into and no citable source was found, which is a different statement from not having looked.",
+    "candidates_considered": "ACER LIMITED (02322276) 100; ACER U.K. LIMITED (02252821) 84; ACER ACCOUNTANCY LIMITED (07949208) 77; ACER ACCOUNTANTS LTD (16099958) 77; ACER ACCOUNTS LTD (13979361) 77",
+    "likely_operating_location": "",
+    "operating_location_source": "",
+    "manually_reviewed": "yes (TB, 2026-08-19)",
+    "fields_overridden": "blocking_reason; company_number; match_confidence; match_score; outcome",
+    "candidates": [
+      {
+        "company_name": "ACER LIMITED",
+        "company_number": "02322276",
+        "company_status": "active",
+        "incorporation_date": "1988-11-28",
+        "registered_office_address": "17 Jaxons Court, Hallgate, Wigan, Lancashire, WN1 1LR",
+        "sic_codes": [
+          "68100 - Buying and selling of own real estate",
+          "68209 - Other letting and operating of own or leased real estate"
+        ],
+        "previous_company_names": [
+          "RINGBUSY LIMITED"
+        ],
+        "score": 100.0,
+        "score_reasons": [
+          "exact match on normalised current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/02322276"
+      },
+      {
+        "company_name": "ACER U.K. LIMITED",
+        "company_number": "02252821",
+        "company_status": "active",
+        "incorporation_date": "1988-05-09",
+        "registered_office_address": "Ground Floor, West Wing, Heathrow Boulevard 4, 280 Bath Road, West Drayton, Middlesex, UB7 0DQ, England",
+        "sic_codes": [
+          "46510 - Wholesale of computers, computer peripheral equipment and software"
+        ],
+        "previous_company_names": [
+          "ACER INTERNATIONAL LIMITED"
+        ],
+        "score": 84.0,
+        "score_reasons": [
+          "string similarity 0.73 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "identical apart from a UK/GB jurisdiction marker",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/02252821"
+      },
+      {
+        "company_name": "ACER ACCOUNTANCY LIMITED",
+        "company_number": "07949208",
+        "company_status": "active",
+        "incorporation_date": "2012-02-14",
+        "registered_office_address": "30 Selbourne Close, Bath, BA1 3HU, England",
+        "sic_codes": [
+          "69203"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.40 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/07949208"
+      },
+      {
+        "company_name": "ACER ACCOUNTANTS LTD",
+        "company_number": "16099958",
+        "company_status": "active",
+        "incorporation_date": "2024-11-25",
+        "registered_office_address": "46 Alnwick Close, Rushden, NN10 0TB, England",
+        "sic_codes": [
+          "69201",
+          "69202"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.40 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/16099958"
+      },
+      {
+        "company_name": "ACER ACCOUNTS LTD",
+        "company_number": "13979361",
+        "company_status": "active",
+        "incorporation_date": "2022-03-16",
+        "registered_office_address": "4 Acer Crescent, Bristol, BS32 4FL, United Kingdom",
+        "sic_codes": [
+          "69201"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.47 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/13979361"
+      }
+    ]
+  },
+  {
+    "original_supplied_name": "A-GAS (UK)",
+    "outcome": "matched",
+    "retrieval_status": "ok",
+    "matched_company_name": "A-GAS (UK) LIMITED",
+    "company_number": "02752249",
+    "company_status": "active",
+    "incorporation_date": "1992-10-01",
+    "registered_office_address": "Banyard Road, Portbury, Bristol, BS20 7XH",
+    "sic_codes": "39000 - Remediation activities and other waste management services; 46120 - Agents involved in the sale of fuels, ores, metals and industrial chemicals",
+    "previous_company_names": "A-GAS LIMITED; OVAL (825) LIMITED",
+    "match_confidence": "high",
+    "match_score": "100",
+    "matched_on": "current name",
+    "blocking_reason": "",
+    "notes": "The A-Gas group publishes two Bristol addresses, and they belong to different legal entities. 'A-Gas International (Head Office)' is at Units 7&8 Gordano Court, Serbert Close, Portishead, BS20 7FS; 'A-Gas in the UK' is at Banyard Road, Portbury, BS20 7XH. The supplied name is A-GAS (UK), which matched A-GAS (UK) LIMITED (02752249), whose registered office is Banyard Road. The Portishead address belongs to the group head office and to a separate registered company. The UK operating address is therefore recorded here, not the group one. Worth noting that picking the address a search engine surfaces first would have attached the wrong site to this entity.",
+    "candidates_considered": "A-GAS (UK) LIMITED (02752249) 100; A-GAS LIMITED (02795349) 92; ARAMCO GAS UK LTD. (16928957) 46; ARAMCO GAS UK LP LTD. (16929173) 46; ASSURED GAS UK LTD (11370136) 44",
+    "likely_operating_location": "Banyard Road, Portbury, Bristol, BS20 7XH",
+    "operating_location_source": "A-Gas website, https://www.agas.com/contact-us/ (accessed 2026-08-19)",
+    "manually_reviewed": "yes (TB, 2026-08-19)",
+    "fields_overridden": "likely_operating_location; operating_location_source",
+    "candidates": [
+      {
+        "company_name": "A-GAS (UK) LIMITED",
+        "company_number": "02752249",
+        "company_status": "active",
+        "incorporation_date": "1992-10-01",
+        "registered_office_address": "Banyard Road, Portbury, Bristol, BS20 7XH",
+        "sic_codes": [
+          "39000 - Remediation activities and other waste management services",
+          "46120 - Agents involved in the sale of fuels, ores, metals and industrial chemicals"
+        ],
+        "previous_company_names": [
+          "A-GAS LIMITED",
+          "OVAL (825) LIMITED"
+        ],
+        "score": 100.0,
+        "score_reasons": [
+          "exact match on normalised current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/02752249"
+      },
+      {
+        "company_name": "A-GAS LIMITED",
+        "company_number": "02795349",
+        "company_status": "active",
+        "incorporation_date": "1993-03-03",
+        "registered_office_address": "Banyard Road, Portbury, Bristol, BS20 7XH",
+        "sic_codes": [
+          "99999 - Dormant company"
+        ],
+        "previous_company_names": [
+          "A-GAS (UK) LIMITED",
+          "A-GAIN LIMITED",
+          "OVAL (861) LIMITED"
+        ],
+        "score": 92.0,
+        "score_reasons": [
+          "string similarity 0.77 on current name",
+          "identical apart from a UK/GB jurisdiction marker",
+          "exact match on previous name 'A-GAS (UK) LIMITED'",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/02795349"
+      },
+      {
+        "company_name": "ARAMCO GAS UK LTD.",
+        "company_number": "16928957",
+        "company_status": "active",
+        "incorporation_date": "2025-12-23",
+        "registered_office_address": "10 Portman Square, London, W1H 6AZ, United Kingdom",
+        "sic_codes": [
+          "64209 - Activities of other holding companies n.e.c."
+        ],
+        "previous_company_names": [],
+        "score": 45.9,
+        "score_reasons": [
+          "string similarity 0.76 on current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/16928957"
+      },
+      {
+        "company_name": "ARAMCO GAS UK LP LTD.",
+        "company_number": "16929173",
+        "company_status": "active",
+        "incorporation_date": "2025-12-23",
+        "registered_office_address": "10 Portman Square, London, W1H 6AZ, United Kingdom",
+        "sic_codes": [
+          "64209 - Activities of other holding companies n.e.c."
+        ],
+        "previous_company_names": [],
+        "score": 45.9,
+        "score_reasons": [
+          "string similarity 0.76 on current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/16929173"
+      },
+      {
+        "company_name": "ASSURED GAS UK LTD",
+        "company_number": "11370136",
+        "company_status": "active",
+        "incorporation_date": "2018-05-18",
+        "registered_office_address": "8 Langham Crescent, Billericay, CM12 9QZ, England",
+        "sic_codes": [
+          "43220"
+        ],
+        "previous_company_names": [],
+        "score": 44.0,
+        "score_reasons": [
+          "string similarity 0.73 on current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/11370136"
+      }
+    ]
+  },
+  {
+    "original_supplied_name": "Air Liquide Ltd",
+    "outcome": "matched",
+    "retrieval_status": "ok",
+    "matched_company_name": "AIR LIQUIDE UK LIMITED",
+    "company_number": "00232592",
+    "company_status": "active",
+    "incorporation_date": "1928-08-09",
+    "registered_office_address": "Station Road, Coleshill, Birmingham, West Midlands, B46 1JY",
+    "sic_codes": "20110 - Manufacture of industrial gases; 32990 - Other manufacturing n.e.c.",
+    "previous_company_names": "MESSER UK LIMITED; MG GAS PRODUCTS LIMITED; DISTILLERS MG LIMITED; DISTILLERS COMPANY (CARBON DIOXIDE) LIMITED(THE)",
+    "match_confidence": "medium",
+    "match_score": "84",
+    "matched_on": "current name (jurisdiction variant)",
+    "blocking_reason": "",
+    "notes": "AUTOMATED ASSESSMENT (before manual review): An exact name match was found, but 'AIR LIQUIDE UK LIMITED' (00232592) is the same name with a UK jurisdiction marker. For a well-known brand the jurisdiction variant is often the intended entity and the exact match an unrelated company. The automated stage withheld identity because its evidence did not support asserting the original candidate. The candidate and its score are reported so that a reviewer can confirm or reject it. REVIEW DECISION: resolved to AIR LIQUIDE UK LIMITED (00232592) rather than the exact-name match AIR LIQUIDE LIMITED (02103630). Evidence: 00232592 files under SIC 20110, manufacture of industrial gases, was incorporated in 1928 and was previously DISTILLERS COMPANY (CARBON DIOXIDE) LIMITED, which is a continuous industrial gases lineage. 02103630 files under SIC 21100, basic pharmaceutical products, and its previous names were LINDE GAS UK LIMITED and before that FORK LIFT SPARES LIMITED, indicating a repurposed entity. Basis: Companies House filed data, both records retrieved in this run. OPERATING LOCATION: confirmed. Air Liquide publishes Station Road, Coleshill, Birmingham B46 1JY as the address of Air Liquide UK, and this is the same address as the registered office of 00232592. Registered office and operating site coincide for this entity.",
+    "candidates_considered": "AIR LIQUIDE LIMITED (02103630) 100; AIR LIQUIDE UK LIMITED (00232592) 84; AIR LIQUIDE HEALTHCARE LIMITED (02230411) 77; AIR LIQUIDE UK PENSION TRUSTEES LIMITED (03668663) 59; AIR LIQUIDE OIL AND GAS SERVICES LIMITED (08811231) 50",
+    "likely_operating_location": "Station Road, Coleshill, Birmingham, B46 1JY",
+    "operating_location_source": "Air Liquide website, https://uk.airliquide.com (accessed 2026-08-19)",
+    "manually_reviewed": "yes (TB, 2026-08-19)",
+    "fields_overridden": "blocking_reason; company_number; likely_operating_location; match_confidence; match_score; operating_location_source; outcome",
+    "candidates": [
+      {
+        "company_name": "AIR LIQUIDE LIMITED",
+        "company_number": "02103630",
+        "company_status": "active",
+        "incorporation_date": "1987-02-25",
+        "registered_office_address": "Station Road, Coleshill, Birmingham, West Midlands, B46 1JY",
+        "sic_codes": [
+          "21100 - Manufacture of basic pharmaceutical products"
+        ],
+        "previous_company_names": [
+          "LINDE GAS UK LIMITED",
+          "FORK LIFT SPARES LIMITED"
+        ],
+        "score": 100.0,
+        "score_reasons": [
+          "exact match on normalised current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/02103630"
+      },
+      {
+        "company_name": "AIR LIQUIDE UK LIMITED",
+        "company_number": "00232592",
+        "company_status": "active",
+        "incorporation_date": "1928-08-09",
+        "registered_office_address": "Station Road, Coleshill, Birmingham, West Midlands, B46 1JY",
+        "sic_codes": [
+          "20110 - Manufacture of industrial gases",
+          "32990 - Other manufacturing n.e.c."
+        ],
+        "previous_company_names": [
+          "MESSER UK LIMITED",
+          "MG GAS PRODUCTS LIMITED",
+          "DISTILLERS MG LIMITED",
+          "DISTILLERS COMPANY (CARBON DIOXIDE) LIMITED(THE)"
+        ],
+        "score": 84.0,
+        "score_reasons": [
+          "string similarity 0.88 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "identical apart from a UK/GB jurisdiction marker",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/00232592"
+      },
+      {
+        "company_name": "AIR LIQUIDE HEALTHCARE LIMITED",
+        "company_number": "02230411",
+        "company_status": "active",
+        "incorporation_date": "1988-03-15",
+        "registered_office_address": "Air Liquide Healthcare Limited Station Road, Coleshill, Birmingham, B46 1JY, England",
+        "sic_codes": [
+          "86900"
+        ],
+        "previous_company_names": [
+          "AIR LIQUIDE (HOMECARE) LTD.",
+          "AIR LIQUIDE SOUTH EAST LIMITED",
+          "ALLIED RESPIRATORY LIMITED",
+          "ALLIED OXYCARE LIMITED",
+          "THE OMNICARE GROUP LIMITED",
+          "THE MEDICAL HOLDINGS GROUP LIMITED",
+          "RINKHOLD LIMITED"
+        ],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.67 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/02230411"
+      },
+      {
+        "company_name": "AIR LIQUIDE UK PENSION TRUSTEES LIMITED",
+        "company_number": "03668663",
+        "company_status": "active",
+        "incorporation_date": "1998-11-17",
+        "registered_office_address": "Station Road, Coleshill, Birmingham, Warwickshire, B46 1JY",
+        "sic_codes": [
+          "94990"
+        ],
+        "previous_company_names": [
+          "MESSER UK PENSION TRUSTEES LIMITED",
+          "67 VSQ LIMITED"
+        ],
+        "score": 59.0,
+        "score_reasons": [
+          "string similarity 0.52 on current name",
+          "every supplied word present, 3 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/03668663"
+      },
+      {
+        "company_name": "AIR LIQUIDE OIL AND GAS SERVICES LIMITED",
+        "company_number": "08811231",
+        "company_status": "active",
+        "incorporation_date": "2013-12-11",
+        "registered_office_address": "Station Road, Coleshill, Birmingham, West Midlands, B46 1JY",
+        "sic_codes": [
+          "32990 - Other manufacturing n.e.c."
+        ],
+        "previous_company_names": [],
+        "score": 50.0,
+        "score_reasons": [
+          "string similarity 0.51 on current name",
+          "every supplied word present, 4 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/08811231"
+      }
+    ]
+  },
+  {
+    "original_supplied_name": "Arm Limited",
+    "outcome": "matched",
+    "retrieval_status": "ok",
+    "matched_company_name": "ARM LIMITED",
+    "company_number": "02557590",
+    "company_status": "active",
+    "incorporation_date": "1990-11-12",
+    "registered_office_address": "110 Fulbourn Road, Cambridge, Cambridgeshire, CB1 9NJ",
+    "sic_codes": "82990 - Other business support service activities n.e.c.",
+    "previous_company_names": "ADVANCED RISC MACHINES LIMITED; WIDELOGIC LIMITED",
+    "match_confidence": "high",
+    "match_score": "100",
+    "matched_on": "current name",
+    "blocking_reason": "",
+    "notes": "The supplied name is a single short token, so name evidence is weaker than the score suggests: many unrelated companies share short names, and an organisation may use one only as a trading brand. Operating location and registered office coincide for this record.",
+    "candidates_considered": "ARM LIMITED (02557590) 100; ARM ABODES LIMITED (15237167) 77; ARM ACCOUNTANCY LIMITED (09424476) 77; ARM ACQUISITIONS LTD (16789801) 77; ARM ADVISERS LIMITED (09648695) 77",
+    "likely_operating_location": "No.1 St Michael’s, 36 Jackson’s Row, Manchester, M2 5WD",
+    "operating_location_source": "https://www.arm.com/company/offices (accessed 2026-08-19)",
+    "manually_reviewed": "yes (TB, 2026-08-19)",
+    "fields_overridden": "likely_operating_location; operating_location_source",
+    "candidates": [
+      {
+        "company_name": "ARM LIMITED",
+        "company_number": "02557590",
+        "company_status": "active",
+        "incorporation_date": "1990-11-12",
+        "registered_office_address": "110 Fulbourn Road, Cambridge, Cambridgeshire, CB1 9NJ",
+        "sic_codes": [
+          "82990 - Other business support service activities n.e.c."
+        ],
+        "previous_company_names": [
+          "ADVANCED RISC MACHINES LIMITED",
+          "WIDELOGIC LIMITED"
+        ],
+        "score": 100.0,
+        "score_reasons": [
+          "exact match on normalised current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/02557590"
+      },
+      {
+        "company_name": "ARM ABODES LIMITED",
+        "company_number": "15237167",
+        "company_status": "active",
+        "incorporation_date": "2023-10-26",
+        "registered_office_address": "9 Cawbeck Road, Little Canfield, Dunmow, CM6 1FY, England",
+        "sic_codes": [
+          "68100 - Buying and selling of own real estate",
+          "68209 - Other letting and operating of own or leased real estate"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.46 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/15237167"
+      },
+      {
+        "company_name": "ARM ACCOUNTANCY LIMITED",
+        "company_number": "09424476",
+        "company_status": "active",
+        "incorporation_date": "2015-02-05",
+        "registered_office_address": "Union House, 111 New Union Street, Coventry, CV1 2NT, England",
+        "sic_codes": [
+          "74909 - Other professional, scientific and technical activities n.e.c."
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.33 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/09424476"
+      },
+      {
+        "company_name": "ARM ACQUISITIONS LTD",
+        "company_number": "16789801",
+        "company_status": "active",
+        "incorporation_date": "2025-10-16",
+        "registered_office_address": "82 James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, England",
+        "sic_codes": [
+          "68209 - Other letting and operating of own or leased real estate"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.32 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/16789801"
+      },
+      {
+        "company_name": "ARM ADVISERS LIMITED",
+        "company_number": "09648695",
+        "company_status": "active",
+        "incorporation_date": "2015-06-19",
+        "registered_office_address": "Flat 8 20 New Globe Walk, London, SE1 9DX, United Kingdom",
+        "sic_codes": [
+          "70221"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.40 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/09648695"
+      }
+    ]
+  },
+  {
+    "original_supplied_name": "Gas Sensing",
+    "outcome": "matched",
+    "retrieval_status": "ok",
+    "matched_company_name": "GAS SENSING SOLUTIONS LTD.",
+    "company_number": "SC284351",
+    "company_status": "active",
+    "incorporation_date": "2005-05-05",
+    "registered_office_address": "Suite 2, Ground Floor Orchard Brae House, 30 Queensferry Road, Edinburgh, EH4 2HS, United Kingdom",
+    "sic_codes": "26511 - Manufacture of electronic measuring, testing etc. equipment, not for industrial process control; 26512 - Manufacture of electronic industrial process control equipment",
+    "previous_company_names": "WORLDWIDE TECHNOLOGY LTD.",
+    "match_confidence": "medium",
+    "match_score": "77",
+    "matched_on": "current name",
+    "blocking_reason": "",
+    "notes": "AUTOMATED ASSESSMENT (before manual review): The automated stage withheld identity because its evidence did not support asserting the original candidate. The candidate and its score are reported so that a reviewer can confirm or reject it. REVIEW DECISION: resolved to GAS SENSING SOLUTIONS LTD (SC284351). The supplied name is a truncation of the registered name; the filed activity, SIC 26511 and 26512 for electronic measuring and process control equipment, is consistent. The automated score of 77 reflects the two missing words rather than doubt about identity. NOTE THE GEOGRAPHY: the registered office is in Edinburgh and has the character of a company-secretarial address; the company operates from Cumbernauld. Anyone using the registered office to place this company in a regional cluster would put it in the wrong one.",
+    "candidates_considered": "GAS SENSING SOLUTIONS LTD. (SC284351) 77; GAS ANALYSIS AND SENSING GROUP LIMITED (09812503) 59; AP SENSING UK LTD (09760934) 45; ECO SENSING LIMITED (10542479) 44; FURLONG SENSING LTD (13836717) 42",
+    "likely_operating_location": "60-62 Grayshill Road, Westfield Industrial Estate, Cumbernauld, G68 9HQ",
+    "operating_location_source": "https://www.gassensing.co.uk/ (accessed 2026-08-19)",
+    "manually_reviewed": "yes (TB, 2026-08-19)",
+    "fields_overridden": "blocking_reason; company_number; likely_operating_location; match_confidence; match_score; operating_location_source; outcome",
+    "candidates": [
+      {
+        "company_name": "GAS SENSING SOLUTIONS LTD.",
+        "company_number": "SC284351",
+        "company_status": "active",
+        "incorporation_date": "2005-05-05",
+        "registered_office_address": "Suite 2, Ground Floor Orchard Brae House, 30 Queensferry Road, Edinburgh, EH4 2HS, United Kingdom",
+        "sic_codes": [
+          "26511 - Manufacture of electronic measuring, testing etc. equipment, not for industrial process control",
+          "26512 - Manufacture of electronic industrial process control equipment"
+        ],
+        "previous_company_names": [
+          "WORLDWIDE TECHNOLOGY LTD."
+        ],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.69 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/SC284351"
+      },
+      {
+        "company_name": "GAS ANALYSIS AND SENSING GROUP LIMITED",
+        "company_number": "09812503",
+        "company_status": "active",
+        "incorporation_date": "2015-10-06",
+        "registered_office_address": "St George's House, George Street, Huntingdon, Cambridgeshire, PE29 3GH, United Kingdom",
+        "sic_codes": [
+          "94120"
+        ],
+        "previous_company_names": [],
+        "score": 59.0,
+        "score_reasons": [
+          "string similarity 0.54 on current name",
+          "every supplied word present, 3 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/09812503"
+      },
+      {
+        "company_name": "AP SENSING UK LTD",
+        "company_number": "09760934",
+        "company_status": "active",
+        "incorporation_date": "2015-09-03",
+        "registered_office_address": "C/O Flb Accountants Llp 1010 Eskdale Road, Winnersh Triangle, Wokingham, RG41 5TS, United Kingdom",
+        "sic_codes": [
+          "72190 - Other research and experimental development on natural sciences and engineering"
+        ],
+        "previous_company_names": [],
+        "score": 45.2,
+        "score_reasons": [
+          "string similarity 0.75 on current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/09760934"
+      },
+      {
+        "company_name": "ECO SENSING LIMITED",
+        "company_number": "10542479",
+        "company_status": "active",
+        "incorporation_date": "2016-12-29",
+        "registered_office_address": "The Barn, 12a High Street, Wheathampstead, Herts, AL4 8AA, England",
+        "sic_codes": [
+          "72190 - Other research and experimental development on natural sciences and engineering"
+        ],
+        "previous_company_names": [],
+        "score": 44.0,
+        "score_reasons": [
+          "string similarity 0.73 on current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/10542479"
+      },
+      {
+        "company_name": "FURLONG SENSING LTD",
+        "company_number": "13836717",
+        "company_status": "active",
+        "incorporation_date": "2022-01-10",
+        "registered_office_address": "5 Crowsfurlong, Rugby, CV23 0WD, England",
+        "sic_codes": [
+          "62012 - Business and domestic software development",
+          "72190 - Other research and experimental development on natural sciences and engineering"
+        ],
+        "previous_company_names": [],
+        "score": 42.1,
+        "score_reasons": [
+          "string similarity 0.69 on current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/13836717"
+      }
+    ]
+  },
+  {
+    "original_supplied_name": "GSS",
+    "outcome": "review_required",
+    "retrieval_status": "ok",
+    "matched_company_name": "",
+    "company_number": "",
+    "company_status": "",
+    "incorporation_date": "",
+    "registered_office_address": "",
+    "sic_codes": "",
+    "previous_company_names": "",
+    "match_confidence": "high",
+    "match_score": "100",
+    "matched_on": "",
+    "blocking_reason": "implausible_activity",
+    "notes": "The name matches exactly, but the only filed activity for 00713802 is property or finance. Where the supplied name is a trading brand this usually indicates an unrelated company that happens to share the name. The supplied name is a single short token, so name evidence is weaker than the score suggests: many unrelated companies share short names, and an organisation may use one only as a trading brand. Identity fields are left blank because the evidence does not support asserting this match. The candidate and its score are reported so that a reviewer can confirm or reject it. REVIEW DECISION: no match asserted. The exact-name match GSS LIMITED (00713802) is rejected: it files under SIC 68209, letting and operating of real estate, and was previously GROWER AND SMALLHOLDER SERVICES LIMITED, so it is an unrelated company that abbreviated its name. The likely intended organisation is Gas Sensing Solutions Ltd (SC284351), which uses GSS as its trading brand, and would make this a duplicate of the 'Gas Sensing' record. That link cannot be established from Companies House, which holds no record of trading brands, and no candidate search returned SC284351 for the query 'GSS'. Asserting it would rest on outside knowledge rather than on evidence in the data, so it is recorded as unresolved with the hypothesis stated.",
+    "candidates_considered": "GSS LIMITED (00713802) 100; GSS ACCESS LTD (08062824) 77; GSS ACCOUNTANTS LIMITED (13209563) 77; GSS ACQUISITIONS LTD (16659501) 77; GSS ADVISORY LTD (11581709) 77",
+    "likely_operating_location": "",
+    "operating_location_source": "",
+    "manually_reviewed": "yes (TB, 2026-08-19)",
+    "fields_overridden": "outcome",
+    "candidates": [
+      {
+        "company_name": "GSS LIMITED",
+        "company_number": "00713802",
+        "company_status": "active",
+        "incorporation_date": "1962-01-26",
+        "registered_office_address": "61-67 Rectory Road Rectory Road, Wivenhoe, Colchester, CO7 9ES, England",
+        "sic_codes": [
+          "68209 - Other letting and operating of own or leased real estate"
+        ],
+        "previous_company_names": [
+          "GROWER AND SMALLHOLDER SERVICES LIMITED"
+        ],
+        "score": 100.0,
+        "score_reasons": [
+          "exact match on normalised current name",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/00713802"
+      },
+      {
+        "company_name": "GSS ACCESS LTD",
+        "company_number": "08062824",
+        "company_status": "active",
+        "incorporation_date": "2012-05-09",
+        "registered_office_address": "3 Consett Road, Consett, DH8 9QL, England",
+        "sic_codes": [
+          "43999"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.46 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/08062824"
+      },
+      {
+        "company_name": "GSS ACCOUNTANTS LIMITED",
+        "company_number": "13209563",
+        "company_status": "active",
+        "incorporation_date": "2021-02-18",
+        "registered_office_address": "The Cleve, Mantle Street, Wellington, Somerset, TA21 8SN, England",
+        "sic_codes": [
+          "69201"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.33 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/13209563"
+      },
+      {
+        "company_name": "GSS ACQUISITIONS LTD",
+        "company_number": "16659501",
+        "company_status": "active",
+        "incorporation_date": "2025-08-19",
+        "registered_office_address": "12 Chase Cross Road, Collier Row, Romford, London, RM5 3PR, England",
+        "sic_codes": [
+          "68100 - Buying and selling of own real estate"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.32 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/16659501"
+      },
+      {
+        "company_name": "GSS ADVISORY LTD",
+        "company_number": "11581709",
+        "company_status": "active",
+        "incorporation_date": "2018-09-21",
+        "registered_office_address": "Marvik, Chilworth Road, Chilworth, Southampton, SO16 7JU, England",
+        "sic_codes": [
+          "69201"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.40 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/11581709"
+      }
+    ]
+  },
+  {
+    "original_supplied_name": "LS3 LIMITED",
+    "outcome": "review_required",
+    "retrieval_status": "ok",
+    "matched_company_name": "",
+    "company_number": "",
+    "company_status": "",
+    "incorporation_date": "",
+    "registered_office_address": "",
+    "sic_codes": "",
+    "previous_company_names": "",
+    "match_confidence": "high",
+    "match_score": "92",
+    "matched_on": "",
+    "blocking_reason": "",
+    "notes": "The supplied name is a single short token, so name evidence is weaker than the score suggests: many unrelated companies share short names, and an organisation may use one only as a trading brand. REVIEW DECISION: no match asserted, despite the automated result. The pipeline resolves this to IBM LIMITED (01503908), which is correct as a matter of record: that company was registered as LS3 LIMITED from 1980 until 2000, and the match is on that former name. I am withholding it because the supplied list is a list of current organisations, and asserting IBM against a name it stopped using twenty-six years ago is more likely to mislead than to help. 01503908 also files as a non-trading company, so it is not IBM's UK operating entity. No active company is currently registered as LS3 LIMITED; the only exact-name match, 06687817, was dissolved in 2012. Recorded as a strong lead requiring confirmation from whoever compiled the list.",
+    "candidates_considered": "IBM LIMITED (01503908) 92; LS3 DEVELOPMENTS LIMITED (05524699) 77; LS3 PROPERTIES LTD (15081414) 77; LS3 LTD (11810079) 70; LS3 LTD (08989039) 70",
+    "likely_operating_location": "",
+    "operating_location_source": "",
+    "manually_reviewed": "yes (TB, 2026-08-19)",
+    "fields_overridden": "identity_withheld; outcome",
+    "candidates": [
+      {
+        "company_name": "IBM LIMITED",
+        "company_number": "01503908",
+        "company_status": "active",
+        "incorporation_date": "1980-06-25",
+        "registered_office_address": "Building C Ibm Hursley Office, Hursley Park Road, Winchester, Hampshire, SO21 2JN, United Kingdom",
+        "sic_codes": [
+          "74990 - Non-trading company"
+        ],
+        "previous_company_names": [
+          "LS3 LIMITED"
+        ],
+        "score": 92.0,
+        "score_reasons": [
+          "string similarity 0.00 on current name",
+          "exact match on previous name 'LS3 LIMITED'",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/01503908"
+      },
+      {
+        "company_name": "LS3 DEVELOPMENTS LIMITED",
+        "company_number": "05524699",
+        "company_status": "active",
+        "incorporation_date": "2005-08-02",
+        "registered_office_address": "Charnwood Accountants, The Point, Granite Way, Mountsorrel, Leicestershire, LE12 7TZ",
+        "sic_codes": [
+          "43390 - Other building completion and finishing"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.32 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/05524699"
+      },
+      {
+        "company_name": "LS3 PROPERTIES LTD",
+        "company_number": "15081414",
+        "company_status": "active",
+        "incorporation_date": "2023-08-18",
+        "registered_office_address": "10 Frog Lane Titchfield, Fareham, Hampshire, PO14 4DU, England",
+        "sic_codes": [
+          "68209 - Other letting and operating of own or leased real estate"
+        ],
+        "previous_company_names": [],
+        "score": 77.0,
+        "score_reasons": [
+          "string similarity 0.35 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/15081414"
+      },
+      {
+        "company_name": "LS3 LTD",
+        "company_number": "11810079",
+        "company_status": "dissolved",
+        "incorporation_date": "2019-02-06",
+        "registered_office_address": "34 Love Lane, Stourbridge, DY8 2LD, England",
+        "sic_codes": [
+          "62012 - Business and domestic software development",
+          "62020 - Information technology consultancy activities"
+        ],
+        "previous_company_names": [],
+        "score": 70.0,
+        "score_reasons": [
+          "exact match on normalised current name",
+          "status 'dissolved' (-30)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/11810079"
+      },
+      {
+        "company_name": "LS3 LTD",
+        "company_number": "08989039",
+        "company_status": "dissolved",
+        "incorporation_date": "2014-04-09",
+        "registered_office_address": "34 Love Lane, Stourbriidge, DY8 2LD",
+        "sic_codes": [
+          "62020 - Information technology consultancy activities"
+        ],
+        "previous_company_names": [],
+        "score": 70.0,
+        "score_reasons": [
+          "exact match on normalised current name",
+          "status 'dissolved' (-30)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/08989039"
+      }
+    ]
+  },
+  {
+    "original_supplied_name": "Mediatek Inc",
+    "outcome": "review_required",
+    "retrieval_status": "ok",
+    "matched_company_name": "",
+    "company_number": "",
+    "company_status": "",
+    "incorporation_date": "",
+    "registered_office_address": "",
+    "sic_codes": "",
+    "previous_company_names": "",
+    "match_confidence": "medium",
+    "match_score": "70",
+    "matched_on": "",
+    "blocking_reason": "foreign_legal_form; near_tie; below_high",
+    "notes": "The supplied name carries the non-UK legal form 'INC', so it names a foreign parent rather than a UK-registered entity. Any UK match is a subsidiary or affiliate and may trade under a different name. 'MEDIATEK GLOBAL HOLDINGS LIMITED' (13578181) scores 68 against 70. Too close to separate on name evidence alone. Identity fields are left blank because the evidence does not support asserting this match. The candidate and its score are reported so that a reviewer can confirm or reject it. REVIEW DECISION: no match asserted. 'Inc' is not a UK legal form, so the supplied name refers to the Taiwanese parent and no UK entity can carry it. Of the candidates retrieved, MEDIATEK LTD (12021192) is dissolved, MEDIATEK SWEDEN AB (FC031926) is a branch registration of a foreign company holding no filed activity, and MEDIATEK GLOBAL HOLDINGS LIMITED (13578181) is a holding company. MEDIATEK RESEARCH UK LIMITED (11747119) is a plausible operating entity, filing under SIC 61200 for wireless telecommunications at Cambourne Business Park. Choosing between a holding company and an R&D subsidiary requires knowing which the supplied list meant, which the register cannot answer. This record needs a decision from whoever compiled the list.",
+    "candidates_considered": "MEDIATEK LTD (12021192) 70; MEDIATEK GLOBAL HOLDINGS LIMITED (13578181) 68; MEDIATEK RESEARCH UK LIMITED (11747119) 68; MEDIATEK SWEDEN AB (FC031926) 57; MEDIATEK SOLUTIONS LTD (07289134) 43",
+    "likely_operating_location": "",
+    "operating_location_source": "",
+    "manually_reviewed": "yes (TB, 2026-08-19)",
+    "fields_overridden": "outcome",
+    "candidates": [
+      {
+        "company_name": "MEDIATEK LTD",
+        "company_number": "12021192",
+        "company_status": "dissolved",
+        "incorporation_date": "2019-05-29",
+        "registered_office_address": "20-22 Wenlock Road, London, N1 7GU, England",
+        "sic_codes": [
+          "46520 - Wholesale of electronic and telecommunications equipment and parts",
+          "63120"
+        ],
+        "previous_company_names": [],
+        "score": 70.0,
+        "score_reasons": [
+          "exact match on normalised current name",
+          "status 'dissolved' (-30)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/12021192"
+      },
+      {
+        "company_name": "MEDIATEK GLOBAL HOLDINGS LIMITED",
+        "company_number": "13578181",
+        "company_status": "active",
+        "incorporation_date": "2021-08-23",
+        "registered_office_address": "Building 2010 Cambourne Business Park, Cambourne, Cambridge, CB23 6DW, United Kingdom",
+        "sic_codes": [
+          "64209 - Activities of other holding companies n.e.c."
+        ],
+        "previous_company_names": [],
+        "score": 68.0,
+        "score_reasons": [
+          "string similarity 0.50 on current name",
+          "every supplied word present, 2 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/13578181"
+      },
+      {
+        "company_name": "MEDIATEK RESEARCH UK LIMITED",
+        "company_number": "11747119",
+        "company_status": "active",
+        "incorporation_date": "2019-01-02",
+        "registered_office_address": "Building 2010 Cambourne Business Park, Cambourne, Cambridge, CB23 6DW, United Kingdom",
+        "sic_codes": [
+          "61200 - Wireless telecommunications activities",
+          "71121 - Engineering design activities for industrial process and production"
+        ],
+        "previous_company_names": [],
+        "score": 68.0,
+        "score_reasons": [
+          "string similarity 0.57 on current name",
+          "every supplied word present, 2 extra word(s) in candidate",
+          "active (+4)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/11747119"
+      },
+      {
+        "company_name": "MEDIATEK SWEDEN AB",
+        "company_number": "FC031926",
+        "company_status": "active",
+        "incorporation_date": "2012-10-29",
+        "registered_office_address": "Branch Registration, Refer To Parent Registry",
+        "sic_codes": [],
+        "previous_company_names": [],
+        "score": 57.0,
+        "score_reasons": [
+          "string similarity 0.70 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "active (+4)",
+          "UK establishment of a foreign company, not a UK-incorporated entity (-20)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/FC031926"
+      },
+      {
+        "company_name": "MEDIATEK SOLUTIONS LTD",
+        "company_number": "07289134",
+        "company_status": "dissolved",
+        "incorporation_date": "2010-06-18",
+        "registered_office_address": "5 Jupiter House, Calleva Park, Aldermaston, Reading, Berkshire, RG7 8NN",
+        "sic_codes": [
+          "74990 - Non-trading company"
+        ],
+        "previous_company_names": [],
+        "score": 43.0,
+        "score_reasons": [
+          "string similarity 0.62 on current name",
+          "every supplied word present, 1 extra word(s) in candidate",
+          "status 'dissolved' (-30)"
+        ],
+        "companies_house_url": "https://find-and-update.company-information.service.gov.uk/company/07289134"
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+# Organisation names from Appendix 1 of the UKSC coding test.
+# Reproduced exactly as supplied, including inconsistent capitalisation and
+# legal-form suffixes. Normalising them is the script's job, not the input's.
+ACER LIMITED
+A-GAS (UK)
+Air Liquide Ltd
+Arm Limited
+Gas Sensing
+GSS
+LS3 LIMITED
+Mediatek Inc

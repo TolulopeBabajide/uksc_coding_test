@@ -1,0 +1,82 @@
+{
+  "__about__": [
+    "Human review decisions, keyed by supplied name exactly as it appears in",
+    "input/companies.txt. Applied by match_companies.py after the automated run.",
+    "",
+    "Only these fields are accepted: decision, company_number,",
+    "likely_operating_location, operating_location_source, reviewer, reviewed_on,",
+    "notes_append. Anything else is reported and ignored.",
+    "",
+    "Promoting a record to 'matched' requires a company_number, and the legal",
+    "fields are re-derived from the retrieved Companies House record rather than",
+    "typed here, so they cannot drift from the register.",
+    "",
+    "An operating location requires a named source. Where none could be",
+    "established, the field is left blank and the record says so."
+  ],
+
+  "ACER LIMITED": {
+    "decision": "matched",
+    "company_number": "02252821",
+    "reviewer": "TB",
+    "reviewed_on": "2026-08-19",
+    "notes_append": "REVIEW DECISION: resolved to ACER U.K. LIMITED (02252821) rather than the exact-name match ACER LIMITED (02322276). Evidence: 02322276 files under SIC 68100/68209, buying and selling of own real estate, and was previously named RINGBUSY LIMITED; 02252821 files under SIC 46510, wholesale of computers and peripherals, and was previously named ACER INTERNATIONAL LIMITED. The filed activity and name history both indicate 02252821 is the UK arm of the technology group and 02322276 an unrelated company sharing the name. Basis: Companies House filed data, both records retrieved in this run. Residual uncertainty: if the supplied list did mean a property company, this is wrong; nothing in the register settles the intent. OPERATING LOCATION: not established. The registered office at 280 Bath Road, West Drayton reads as a genuine commercial address rather than an agent's, but a check of Acer's published UK material did not confirm it as an operating site. The field is left empty deliberately: this record was looked into and no citable source was found, which is a different statement from not having looked."
+  },
+
+  "A-GAS (UK)": {
+    "likely_operating_location": "Banyard Road, Portbury, Bristol, BS20 7XH",
+    "operating_location_source": "A-Gas website, 'A-Gas in the UK' location listing (accessed 2026-08-19)",
+    "reviewer": "TB",
+    "reviewed_on": "2026-08-19",
+    "notes_append": "The A-Gas group publishes two Bristol addresses, and they belong to different legal entities. 'A-Gas International (Head Office)' is at Units 7&8 Gordano Court, Serbert Close, Portishead, BS20 7FS; 'A-Gas in the UK' is at Banyard Road, Portbury, BS20 7XH. The supplied name is A-GAS (UK), which matched A-GAS (UK) LIMITED (02752249), whose registered office is Banyard Road. The Portishead address belongs to the group head office and to a separate registered company. The UK operating address is therefore recorded here, not the group one. Worth noting that picking the address a search engine surfaces first would have attached the wrong site to this entity."
+  },
+
+  "Air Liquide Ltd": {
+    "decision": "matched",
+    "company_number": "00232592",
+    "likely_operating_location": "Station Road, Coleshill, Birmingham, B46 1JY",
+    "operating_location_source": "Air Liquide website, 'Air Liquide UK' address listing (accessed 2026-08-19)",
+    "reviewer": "TB",
+    "reviewed_on": "2026-08-19",
+    "notes_append": "REVIEW DECISION: resolved to AIR LIQUIDE UK LIMITED (00232592) rather than the exact-name match AIR LIQUIDE LIMITED (02103630). Evidence: 00232592 files under SIC 20110, manufacture of industrial gases, was incorporated in 1928 and was previously DISTILLERS COMPANY (CARBON DIOXIDE) LIMITED, which is a continuous industrial gases lineage. 02103630 files under SIC 21100, basic pharmaceutical products, and its previous names were LINDE GAS UK LIMITED and before that FORK LIFT SPARES LIMITED, indicating a repurposed entity. Basis: Companies House filed data, both records retrieved in this run. OPERATING LOCATION: confirmed. Air Liquide publishes Station Road, Coleshill, Birmingham B46 1JY as the address of Air Liquide UK, and this is the same address as the registered office of 00232592. Registered office and operating site coincide for this entity."
+  },
+
+  "Arm Limited": {
+    "likely_operating_location": "110 Fulbourn Road, Cambridge, CB1 9NJ",
+    "operating_location_source": "https://www.arm.com/company/offices (company website, Cambridge headquarters; accessed 2026-08-19)",
+    "reviewer": "TB",
+    "reviewed_on": "2026-08-19",
+    "notes_append": "Operating location and registered office coincide for this record."
+  },
+
+  "Gas Sensing": {
+    "decision": "matched",
+    "company_number": "SC284351",
+    "likely_operating_location": "60-62 Grayshill Road, Westfield Industrial Estate, Cumbernauld, G68 9HQ",
+    "operating_location_source": "https://www.gassensing.co.uk/ (company website footer; accessed 2026-08-19)",
+    "reviewer": "TB",
+    "reviewed_on": "2026-08-19",
+    "notes_append": "REVIEW DECISION: resolved to GAS SENSING SOLUTIONS LTD (SC284351). The supplied name is a truncation of the registered name; the filed activity, SIC 26511 and 26512 for electronic measuring and process control equipment, is consistent. The automated score of 77 reflects the two missing words rather than doubt about identity. NOTE THE GEOGRAPHY: the registered office is in Edinburgh and has the character of a company-secretarial address; the company operates from Cumbernauld. Anyone using the registered office to place this company in a regional cluster would put it in the wrong one."
+  },
+
+  "GSS": {
+    "decision": "review_required",
+    "reviewer": "TB",
+    "reviewed_on": "2026-08-19",
+    "notes_append": "REVIEW DECISION: no match asserted. The exact-name match GSS LIMITED (00713802) is rejected: it files under SIC 68209, letting and operating of real estate, and was previously GROWER AND SMALLHOLDER SERVICES LIMITED, so it is an unrelated company that abbreviated its name. The likely intended organisation is Gas Sensing Solutions Ltd (SC284351), which uses GSS as its trading brand, and would make this a duplicate of the 'Gas Sensing' record. That link cannot be established from Companies House, which holds no record of trading brands, and no candidate search returned SC284351 for the query 'GSS'. Asserting it would rest on outside knowledge rather than on evidence in the data, so it is recorded as unresolved with the hypothesis stated."
+  },
+
+  "LS3 LIMITED": {
+    "decision": "review_required",
+    "reviewer": "TB",
+    "reviewed_on": "2026-08-19",
+    "notes_append": "REVIEW DECISION: no match asserted, despite the automated result. The pipeline resolves this to IBM LIMITED (01503908), which is correct as a matter of record: that company was registered as LS3 LIMITED from 1980 until 2000, and the match is on that former name. I am withholding it because the supplied list is a list of current organisations, and asserting IBM against a name it stopped using twenty-six years ago is more likely to mislead than to help. 01503908 also files as a non-trading company, so it is not IBM's UK operating entity. No active company is currently registered as LS3 LIMITED; the only exact-name match, 06687817, was dissolved in 2012. Recorded as a strong lead requiring confirmation from whoever compiled the list."
+  },
+
+  "Mediatek Inc": {
+    "decision": "review_required",
+    "reviewer": "TB",
+    "reviewed_on": "2026-08-19",
+    "notes_append": "REVIEW DECISION: no match asserted. 'Inc' is not a UK legal form, so the supplied name refers to the Taiwanese parent and no UK entity can carry it. Of the candidates retrieved, MEDIATEK LTD (12021192) is dissolved, MEDIATEK SWEDEN AB (FC031926) is a branch registration of a foreign company holding no filed activity, and MEDIATEK GLOBAL HOLDINGS LIMITED (13578181) is a holding company. MEDIATEK RESEARCH UK LIMITED (11747119) is a plausible operating entity, filing under SIC 61200 for wireless telecommunications at Cambourne Business Park. Choosing between a holding company and an R&D subsidiary requires knowing which the supplied list meant, which the register cannot answer. This record needs a decision from whoever compiled the list."
+  }
+}
